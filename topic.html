@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тақырып | SCA Organic</title>
+  <meta name="description" content="Тақырыптың қысқа конспектісі, сатылай кешенді талдау тапсырмалары және интерактив жұмысы.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="topic-page">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html#home">
+        <span class="brand-mark">SCA</span>
+        <span class="brand-copy">
+          <strong>Organic Pathway</strong>
+          <small>Stepwise Cognitive Analysis</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html#technology">Технология</a>
+        <a href="index.html#steps">Сатылай талдау</a>
+        <a href="index.html#units">Бөлімдер</a>
+        <a class="is-active" href="classes.html">Сыныптар</a>
+        <a href="index.html#assessment">Бағалау</a>
+        <a href="index.html#resources">Ресурстар</a>
+      </nav>
+      <a class="nav-cta" href="classes.html">Сыныптарға қайту</a>
+    </header>
+
+    <main>
+      <section class="subpage-hero">
+        <a class="back-link" id="backToChapter" href="classes.html">← Тарауға қайту</a>
+        <nav class="crumbs">
+          <a href="index.html#home">Басты бет</a>
+          <span>•</span>
+          <a href="classes.html">Сыныптар</a>
+          <span>•</span>
+          <a id="crumbTopicGradeLink" href="classes.html">Сынып</a>
+          <span>•</span>
+          <a id="crumbTopicChapterLink" href="classes.html">Тарау</a>
+          <span>•</span>
+          <span id="crumbTopicCurrent">Тақырып</span>
+        </nav>
+        <div class="subpage-head topic-head">
+          <div>
+            <span class="eyebrow" id="pageTopicGradeChip">Сынып</span>
+            <h1 id="pageTopicTitle">Тақырып атауы</h1>
+            <p id="pageTopicSummary" class="topic-summary-lead">Тақырыптың қысқаша мазмұны осы жерде көрінеді.</p>
+          </div>
+          <div class="subpage-stat">
+            <span>Тақырып форматы</span>
+            <strong>Конспект + тапсырма</strong>
+            <p id="topicMetaText">0 саты және 0 интерактив тапсырма.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="topic-overview-section">
+        <div class="topic-overview-grid">
+          <article class="glass-card topic-info-card">
+            <h3>Қысқа конспект</h3>
+            <div class="synopsis-grid" id="synopsisGrid"></div>
+          </article>
+          <article class="glass-card board-card">
+            <h3>Сабақ ағымы</h3>
+            <ol class="board-list" id="lessonFlowList"></ol>
+          </article>
+        </div>
+      </section>
+
+      <section class="steps-section topic-step-section">
+        <article class="section-intro narrow">
+          <span class="eyebrow">Сатылай кешенді талдау</span>
+          <h2>Тапсырмалар тақырыпты бес саты арқылы ашуға құрылған</h2>
+        </article>
+        <div class="stepwise-grid" id="stepwiseGrid"></div>
+      </section>
+
+      <section class="assessment-section topic-task-section">
+        <div class="topic-detail-grid">
+          <article class="assessment-card">
+            <h3>Интерактив тапсырмалар</h3>
+            <ul id="interactiveTaskList"></ul>
+          </article>
+          <article class="assessment-card" id="problemBookCard" hidden>
+            <h3>Есептер жинағынан</h3>
+            <p id="problemBookIntro"></p>
+            <ul id="problemBookList" class="problem-book-list"></ul>
+          </article>
+          <article class="assessment-card">
+            <h3>Танымдық нәтижелер</h3>
+            <ul id="outcomesList"></ul>
+          </article>
+          <article class="assessment-card">
+            <h3>Бағалау логикасы</h3>
+            <p id="assessmentText"></p>
+            <div class="topic-pills">
+              <span id="topicStepCount">0 саты</span>
+              <span id="topicTaskCount">0 тапсырма</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Organic Pathway Platform</p>
+      <p>Тақырыптық сабақ беті</p>
+      <p class="author-sign">Авторы: Айтмұратқызы Жайна</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="topic-page.js"></script>
+</body>
+</html>
